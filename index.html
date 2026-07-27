@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pour Laila ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:linear-gradient(180deg,#ff7eb3,#ff758c,#6a82fb);
+color:white;
+overflow-x:hidden;
+}
+
+section{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:40px;
+text-align:center;
+}
+
+h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+h2{
+font-size:40px;
+margin-bottom:20px;
+}
+
+p{
+max-width:700px;
+font-size:22px;
+line-height:1.7;
+}
+
+button{
+margin-top:40px;
+padding:18px 40px;
+font-size:20px;
+border:none;
+border-radius:50px;
+cursor:pointer;
+background:white;
+color:#ff4b7d;
+font-weight:bold;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+.card{
+background:rgba(255,255,255,.15);
+padding:30px;
+border-radius:25px;
+backdrop-filter:blur(15px);
+margin:25px;
+max-width:800px;
+}
+
+.heart{
+position:fixed;
+top:-20px;
+font-size:20px;
+animation:fall linear forwards;
+pointer-events:none;
+}
+
+@keyframes fall{
+
+100%{
+
+transform:translateY(110vh);
+
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<section>
+
+<h1>❤️ Pour Laila ❤️</h1>
+
+<p>
+
+Il y a des voyages qu'on oublie...
+
+et d'autres qui restent gravés pour toujours.
+
+</p>
+
+<p style="margin-top:30px;">
+
+Celui-ci...
+
+j'ai tellement hâte de le vivre avec toi.
+
+</p>
+
+<button onclick="commencer()">
+
+Commencer notre aventure ❤️
+
+</button>
+
+</section>
+
+<section id="voyage" style="display:none;">
+
+<div class="card">
+
+<h2>🏖️ Wasaga Beach</h2>
+
+<p>
+
+7 au 9 août
+
+<br><br>
+
+Notre première destination.
+
+Deux journées pour relaxer,
+
+marcher sur la plage
+
+et simplement profiter d'être ensemble.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🎡 Clifton Hill</h2>
+
+<p>
+
+9 au 12 août
+
+<br><br>
+
+Des lumières.
+
+Des attractions.
+
+Des fous rires.
+
+Et des souvenirs incroyables.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🌆 Toronto</h2>
+
+<p>
+
+12 au 13 août
+
+<br><br>
+
+Une journée juste toi...
+
+et moi.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🌙 Ottawa</h2>
+
+<p>
+
+Une dernière soirée
+
+avant notre dernière aventure.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🌊 Calypso</h2>
+
+<p>
+
+Une dernière journée
+
+pour rire,
+
+profiter du soleil
+
+et terminer ce voyage en beauté.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>❤️ Pour toi Laila ❤️</h2>
+
+<p>
+
+Merci de faire partie de ma vie.
+
+Merci de partager cette aventure avec moi.
+
+Peu importe où la route nous mènera,
+
+mon endroit préféré
+
+sera toujours à tes côtés.
+
+<br><br>
+
+Je t'aime énormément.
+
+<br><br>
+
+❤️
+
+Jérémy
+
+</p>
+
+</div>
+
+</section>
+
+<script>
+
+function commencer(){
+
+document.querySelector("section").style.display="none";
+
+document.getElementById("voyage").style.display="flex";
+
+}
+
+setInterval(()=>{
+
+const coeur=document.createElement("div");
+
+coeur.className="heart";
+
+coeur.innerHTML="❤️";
+
+coeur.style.left=Math.random()*100+"vw";
+
+coeur.style.fontSize=(Math.random()*20+15)+"px";
+
+coeur.style.animationDuration=(Math.random()*4+4)+"s";
+
+document.body.appendChild(coeur);
+
+setTimeout(()=>{
+
+coeur.remove();
+
+},8000);
+
+},300);
+
+</script>
+
+</body>
+</html>
